@@ -1,0 +1,5 @@
+* [Installing](https://github.com/thisishowmymindworks/ots-tas-tool/wiki/Installing)
+* [Inital setup](https://github.com/thisishowmymindworks/ots-tas-tool/wiki/Initial-setup)
+* [Additional settings](https://github.com/thisishowmymindworks/ots-tas-tool/wiki/Additional-settings)
+* [Creating/running](https://github.com/thisishowmymindworks/ots-tas-tool/wiki/Creating-running-a-TAS)
+* [Tips and tricks](https://github.com/thisishowmymindworks/ots-tas-tool/wiki/Tips-and-tricks)
