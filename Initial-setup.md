@@ -1,0 +1,3 @@
+Before the application can start working there are a couple of paths that need to be set in the settings menu. At minimum you need to point to the executable file for "Out There Somewhere" and the FFDec command line script (ffdec.bat for Windows and ffdec.sh for Mac)
+
+If you are using the steam version you can find the OTS executable in "steamapps/common/outtheresomewhere" inside your steam install folder. For the itch.io version it should be located where ever you unzipped the game. The FFDec file should be in the install folder for the program (usually "Program Files/FFDec")
