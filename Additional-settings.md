@@ -1,0 +1,6 @@
+(See [Inital Setup](/inital_setup) for how to set OTS and ffdec path)
+
+### Savefile clearing and template save insertion
+If you wish for the application to clear all your save slots you need to set the path to the folder where OTS stores it's save files. On windows you can find it at "Program Files\Steam\userdata\<your-steam-id>\263980\remote" if you are using the steam version, and at "%appdata%\Roaming\ots\Local Store" for the itch.io version.
+
+If you want the application to insert a template save file into slot 0, you first need to create the save file by either playing the game normally or through a TAS. Once you have the save file ready, you just go to the folder you set as the save file path in the above section, copy the save file and rename it to "save3.dat" (the file names are zero indexed, so save3 doesn't actually correspond to any slot in the game) Now you can set "Insert template save" in the settings menu and "save3.dat" will be put into the first save slot when you compile a TAS.
