@@ -12,7 +12,9 @@ Here are the different actions broken down:
 * **Jump:** Doing a full jump.
 * **Custom jump:** This is used to define jumps with custom lengths. Here you can define the start and stopping point of the jump (or more correctly, start and stop of when the jump button is being held). This is needed if you need to do shorter hops, or if you are doing any advanced tricks that use boosted jumps in any way (circle jumps, LMOOB, chain jumps, etc). These tricks require you to hold the jump button for longer than a standard full jump.
 ### Comments
-Comments can also be added to your TAS, though they do not affect the run at all. They are just there as a convenience, and to help keep things organized. It's simply a text box you can place at any point in your TAS. 
+Comments can also be added to your TAS, though they do not affect the run at all. They are just there as a convenience, and to help keep things organized. It's simply a text box you can place at any point in your TAS.
+### Re-order
+Using the icon on the very left of any row, you can grab and re-position a row wherever you want it to be. It should be noted that the order of the rows do not affect the TAS in any way. It is only the frame number that is significant to the order the actions are taken. The only exception to this is if you have to opposite actions defined on the same frame. If you for example define both left and right on the same frame using two different rows, then the one that is the furthest down is the one that will actually be used.
 ***
 ## General TAS settings
 At the top there are (currently) two general settings that apply to your TAS as a whole.
