@@ -3,3 +3,5 @@ Before the application can start working there are a couple of paths that need t
 If you are using the steam version you can find the OTS executable in _"steamapps/common/outtheresomewhere"_ inside your steam install folder. For the itch.io version it should be located where ever you unzipped the game. 
 
 The FFDec file should be in the install folder for the program (usually _"Program Files/FFDec"_)
+
+Lastly you now also need to make sure the correct OTS version is selected in the settings menu. It defaults to the Steam version, but if you are using the itch.io version you need to set it to that.
