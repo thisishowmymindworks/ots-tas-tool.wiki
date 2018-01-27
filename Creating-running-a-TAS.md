@@ -14,7 +14,7 @@ Here are the different actions broken down:
 ### Comments
 Comments can also be added to your TAS, though they do not affect the run at all. They are just there as a convenience, and to help keep things organized. It's simply a text box you can place at any point in your TAS.
 ### Re-order
-Using the icon on the very left of any row, you can grab and re-position a row wherever you want it to be. It should be noted that the order of the rows do not affect the TAS in any way. It is only the frame number that is significant to the order the actions are taken. The only exception to this is if you have to opposite actions defined on the same frame. If you for example define both left and right on the same frame using two different rows, then the one that is the furthest down is the one that will actually be used.
+Using the icon on the very left of any row, you can grab and re-position a row wherever you want it to be. It should be noted that the order of the rows do not affect the TAS in any way. It is only the frame number that is significant to the order the actions are taken. The only exception to this is if you have two opposite actions defined on the same frame. If you for example define both left and right on the same frame using two different rows, then the one that is the furthest down is the one that will actually be used.
 ***
 ## General TAS settings
 At the top there are (currently) two general settings that apply to your TAS as a whole.
