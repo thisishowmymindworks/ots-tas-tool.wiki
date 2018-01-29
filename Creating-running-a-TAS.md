@@ -2,7 +2,7 @@
 ### Actions
 Actions are the meat and bone of your TAS. They consist of two parts really. One is the frame number, and the second is an action or actions to take on that frame. You can add actions from the edit menu or, once you've added at least one, you can duplicate them using the button on the right of the row. 
 
-For inputting the frame number you can either use the number keys, up/down keys to increase/decrease by, page up/down to increase/decrease by 10 or the scroll-wheel to scroll to the desired number. 
+For inputting the frame number you can either use the number keys, up/down keys to increase/decrease by 1, page up/down to increase/decrease by 10 or the scroll-wheel to scroll to the desired number. 
 
 Here are the different actions broken down:
 * **Horizontal:** Used for horizontal movement (left/right/stop). Importantly you define when to start doing the action, so you don't need to define it for every frame you want to move left/right. You just define the start frame, and then, when you want to to stop, you just set it to stop on that frame
