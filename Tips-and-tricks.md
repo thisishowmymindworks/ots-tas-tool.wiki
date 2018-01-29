@@ -12,6 +12,8 @@ So if you're doing this using no other external tools you are going to have a ba
 Just so you don't have to figure it out on your own.
 * **Full jump** - for a full jump you need to hold the jump button for about 24 frames
 * **Boosted jump** - for a boosted jump (assuming you are just slightly over a tile away from the wall) you need to shoot the teleshot at most 14 frames after you started your jump. Any later and you will not be boosted
+* **Yuri's speed** - Yuri takes about 12-13 frames to travel the distance of a tile
+* **Teleshot speed** - the teleshot takes about 4 frames to travel the distance of a tile
 * **Teleshot reload** - if you shoot a teleshot the next time you can shoot a teleshot or a gauss shot is the frame you shot at plus 16
 * **Gauss (no upgrade)** - same as above, but it's plus 35
 * **Gauss (upgraded)** - same as above, but it's plus 12
